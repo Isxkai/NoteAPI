@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Logs
+logging.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+
+# Docker
+.dockerignore
+
+# Journal (personal notes)
