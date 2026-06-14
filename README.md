@@ -82,6 +82,7 @@ ALGORITHM=HS256
 
 ### 3. Set up the database
 
+Run db/init.sql or
 Run this SQL to create the required tables:
 
 ```sql
